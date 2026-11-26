@@ -1,0 +1,787 @@
+{
+  "version": "2026.11.23-textura3",
+  "samples": 24,
+  "exercises": 120,
+  "animationFrames": 480,
+  "bandCenterChecks": 405,
+  "maxBandCenterErrorCm": 0.0192,
+  "elapsedSeconds": 8.16,
+  "browserValidation": false,
+  "status": "PASS",
+  "results": [
+    {
+      "sample": "Espinaca",
+      "part": "Hoja verde fresca",
+      "method": "lipid",
+      "extract": "#1d5617",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8481,
+      "greenPixelSignal": 0.875,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2152
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.6329
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.0949
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.057
+        }
+      ],
+      "texture": "01.png"
+    },
+    {
+      "sample": "Cilantro",
+      "part": "Hoja verde fresca",
+      "method": "lipid",
+      "extract": "#225f20",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8804,
+      "greenPixelSignal": 0.9114,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2199
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.6605
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.0837
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0359
+        }
+      ],
+      "texture": "02.png"
+    },
+    {
+      "sample": "Acelga",
+      "part": "Limbo verde, sin penca roja",
+      "method": "lipid",
+      "extract": "#1c5617",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8608,
+      "greenPixelSignal": 0.8864,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2278
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.6329
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.0886
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0506
+        }
+      ],
+      "texture": "03.png"
+    },
+    {
+      "sample": "Lechuga",
+      "part": "Hoja verde, no variedad roja",
+      "method": "lipid",
+      "extract": "#46813e",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.859,
+      "greenPixelSignal": 0.9059,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2179
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.641
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.0962
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0449
+        }
+      ],
+      "texture": "04.png"
+    },
+    {
+      "sample": "Perejil",
+      "part": "Hoja verde fresca",
+      "method": "lipid",
+      "extract": "#1e5617",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8385,
+      "greenPixelSignal": 0.8661,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2174
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.6211
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.0994
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0621
+        }
+      ],
+      "texture": "05.png"
+    },
+    {
+      "sample": "Nopal",
+      "part": "Tejido verde del tallo",
+      "method": "lipid",
+      "extract": "#397431",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8481,
+      "greenPixelSignal": 0.8965,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2152
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.6329
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.1013
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0506
+        }
+      ],
+      "texture": "06.png"
+    },
+    {
+      "sample": "Brócoli",
+      "part": "Inflorescencia verde",
+      "method": "lipid",
+      "extract": "#2f6925",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8261,
+      "greenPixelSignal": 0.8733,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.205
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.6211
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.1118
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0621
+        }
+      ],
+      "texture": "07.png"
+    },
+    {
+      "sample": "Chile poblano",
+      "part": "Pared de fruto verde inmaduro",
+      "method": "lipid",
+      "extract": "#2c6725",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8471,
+      "greenPixelSignal": 0.8908,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2102
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.6369
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.1019
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.051
+        }
+      ],
+      "texture": "08.png"
+    },
+    {
+      "sample": "Calabacita",
+      "part": "Cáscara verde",
+      "method": "lipid",
+      "extract": "#427d3a",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8462,
+      "greenPixelSignal": 0.8998,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2051
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.641
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.109
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0449
+        }
+      ],
+      "texture": "09.png"
+    },
+    {
+      "sample": "Pepino",
+      "part": "Cáscara verde, sin pulpa pálida",
+      "method": "lipid",
+      "extract": "#407c3a",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8693,
+      "greenPixelSignal": 0.9118,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2157
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.6536
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.0915
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0392
+        }
+      ],
+      "texture": "10.png"
+    },
+    {
+      "sample": "Zanahoria",
+      "part": "Raíz naranja",
+      "method": "lipid",
+      "extract": "#d86207",
+      "dominant": "Carotenos · naranja",
+      "chlorophyllShare": 0,
+      "greenPixelSignal": 0.0043,
+      "bands": [
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.0654
+        },
+        {
+          "id": "alphaCarotene",
+          "color": "#eaa12c",
+          "rf": 0.86,
+          "visualShare": 0.281
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.6536
+        }
+      ],
+      "texture": "11.png"
+    },
+    {
+      "sample": "Betabel",
+      "part": "Raíz roja",
+      "method": "betalain",
+      "extract": "#931222",
+      "dominant": "Betacianinas · rojo violeta",
+      "chlorophyllShare": 0,
+      "greenPixelSignal": 0.0033,
+      "bands": [
+        {
+          "id": "betacyanin",
+          "color": "#b12b61",
+          "rf": 0.38,
+          "visualShare": 0.8065
+        },
+        {
+          "id": "betaxanthin",
+          "color": "#e4b72b",
+          "rf": 0.7,
+          "visualShare": 0.1935
+        }
+      ],
+      "texture": "12.png"
+    },
+    {
+      "sample": "Col morada",
+      "part": "Hoja morada; extracto acidificado",
+      "method": "anthocyanin",
+      "extract": "#7e0e34",
+      "dominant": "Antocianinas · rojo violáceo",
+      "chlorophyllShare": 0,
+      "greenPixelSignal": 0.0024,
+      "bands": [
+        {
+          "id": "anthocyaninRed",
+          "color": "#cd3156",
+          "rf": 0.34,
+          "visualShare": 0.3976
+        },
+        {
+          "id": "anthocyaninPurple",
+          "color": "#8f326e",
+          "rf": 0.56,
+          "visualShare": 0.6024
+        }
+      ],
+      "texture": "13.png"
+    },
+    {
+      "sample": "Jitomate",
+      "part": "Pared de fruto rojo maduro",
+      "method": "lipid",
+      "extract": "#c12908",
+      "dominant": "Fracción de licopeno · rojo anaranjado",
+      "chlorophyllShare": 0,
+      "greenPixelSignal": 0.0026,
+      "bands": [
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.0758
+        },
+        {
+          "id": "lycopene",
+          "color": "#d84b2e",
+          "rf": 0.82,
+          "visualShare": 0.7576
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.1667
+        }
+      ],
+      "texture": "14.png"
+    },
+    {
+      "sample": "Aguacate",
+      "part": "Pulpa verde próxima a la cáscara",
+      "method": "lipid",
+      "extract": "#64954a",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.7019,
+      "greenPixelSignal": 0.8441,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.1429
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.559
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.2484
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0497
+        }
+      ],
+      "texture": "15.png"
+    },
+    {
+      "sample": "Manzana verde",
+      "part": "Cáscara verde",
+      "method": "lipid",
+      "extract": "#6c9d58",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.7801,
+      "greenPixelSignal": 0.8819,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.1986
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.5816
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.1773
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0426
+        }
+      ],
+      "texture": "16.png"
+    },
+    {
+      "sample": "Pera",
+      "part": "Cáscara verde",
+      "method": "lipid",
+      "extract": "#7ba45c",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.709,
+      "greenPixelSignal": 0.8575,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.1866
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.5224
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.2537
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0373
+        }
+      ],
+      "texture": "17.png"
+    },
+    {
+      "sample": "Limón",
+      "part": "Cáscara verde, no amarilla",
+      "method": "lipid",
+      "extract": "#447f3b",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.8408,
+      "greenPixelSignal": 0.8977,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.2038
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.6369
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.1146
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0446
+        }
+      ],
+      "texture": "18.png"
+    },
+    {
+      "sample": "Mango",
+      "part": "Pulpa amarilla naranja madura",
+      "method": "lipid",
+      "extract": "#d96f0d",
+      "dominant": "Carotenos · naranja",
+      "chlorophyllShare": 0,
+      "greenPixelSignal": 0.0043,
+      "bands": [
+        {
+          "id": "cryptoxanthin",
+          "color": "#e9a530",
+          "rf": 0.65,
+          "visualShare": 0.2695
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.1317
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.5988
+        }
+      ],
+      "texture": "19.png"
+    },
+    {
+      "sample": "Papaya",
+      "part": "Pulpa naranja madura, variedad sin predominio rojo",
+      "method": "lipid",
+      "extract": "#db7812",
+      "dominant": "Fracción de xantofilas · naranja dorado",
+      "chlorophyllShare": 0,
+      "greenPixelSignal": 0.0047,
+      "bands": [
+        {
+          "id": "cryptoxanthin",
+          "color": "#e9a530",
+          "rf": 0.65,
+          "visualShare": 0.6061
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.3939
+        }
+      ],
+      "texture": "20.png"
+    },
+    {
+      "sample": "Guayaba",
+      "part": "Cáscara verde, no pulpa rosada",
+      "method": "lipid",
+      "extract": "#69974d",
+      "dominant": "Clorofila a · verde azulado",
+      "chlorophyllShare": 0.7143,
+      "greenPixelSignal": 0.8458,
+      "bands": [
+        {
+          "id": "chlorophyllB",
+          "color": "#819c35",
+          "rf": 0.32,
+          "visualShare": 0.1701
+        },
+        {
+          "id": "chlorophyllA",
+          "color": "#187b53",
+          "rf": 0.54,
+          "visualShare": 0.5442
+        },
+        {
+          "id": "xanthophyll",
+          "color": "#e2bd29",
+          "rf": 0.72,
+          "visualShare": 0.2313
+        },
+        {
+          "id": "carotene",
+          "color": "#ed8920",
+          "rf": 0.92,
+          "visualShare": 0.0544
+        }
+      ],
+      "texture": "21.png"
+    },
+    {
+      "sample": "Tuna",
+      "part": "Pulpa de variedad roja",
+      "method": "betalain",
+      "extract": "#a3232c",
+      "dominant": "Betacianinas · rojo violeta",
+      "chlorophyllShare": 0,
+      "greenPixelSignal": 0.0035,
+      "bands": [
+        {
+          "id": "betacyanin",
+          "color": "#b12b61",
+          "rf": 0.38,
+          "visualShare": 0.7353
+        },
+        {
+          "id": "betaxanthin",
+          "color": "#e4b72b",
+          "rf": 0.7,
+          "visualShare": 0.2647
+        }
+      ],
+      "texture": "22.png"
+    },
+    {
+      "sample": "Fresa",
+      "part": "Tejido de fruto rojo maduro",
+      "method": "anthocyanin",
+      "extract": "#c8251f",
+      "dominant": "Antocianinas tipo pelargonidina · rojo",
+      "chlorophyllShare": 0,
+      "greenPixelSignal": 0.0026,
+      "bands": [
+        {
+          "id": "anthocyaninRed",
+          "color": "#cd3156",
+          "rf": 0.34,
+          "visualShare": 0.1667
+        },
+        {
+          "id": "pelargonidin",
+          "color": "#df493c",
+          "rf": 0.5,
+          "visualShare": 0.8333
+        }
+      ],
+      "texture": "23.png"
+    },
+    {
+      "sample": "Uva",
+      "part": "Cáscara de uva morada; extracto acidificado",
+      "method": "anthocyanin",
+      "extract": "#7b123b",
+      "dominant": "Antocianinas · rojo violáceo",
+      "chlorophyllShare": 0,
+      "greenPixelSignal": 0.0026,
+      "bands": [
+        {
+          "id": "anthocyaninRed",
+          "color": "#cd3156",
+          "rf": 0.34,
+          "visualShare": 0.2958
+        },
+        {
+          "id": "anthocyaninPurple",
+          "color": "#8f326e",
+          "rf": 0.56,
+          "visualShare": 0.7042
+        }
+      ],
+      "texture": "24.png"
+    }
+  ]
+}

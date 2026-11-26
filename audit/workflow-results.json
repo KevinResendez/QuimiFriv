@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "samples": 24,
+  "paths": [
+    "selección",
+    "extracción",
+    "separación",
+    "respuesta Rf",
+    "museo",
+    "reporte",
+    "reinicio"
+  ],
+  "textureMatches": 24,
+  "archiveMatches": 24,
+  "flameCompounds": 8,
+  "flameStations": 2,
+  "calculatorCases": 24,
+  "dom": "simulado",
+  "gpu": "sin ejecutar",
+  "animationDurations": "acortadas solo durante esta prueba"
+}

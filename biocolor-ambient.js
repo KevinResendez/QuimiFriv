@@ -1,0 +1,11 @@
+/* Original procedural ambient composition. Independent of sound effects. */
+(() => {
+let ctx,bus,timer,enabled=false,volume=.15,bar=0;const voices=new Set();const chords=[[130.81,164.81,196,293.66],[110,164.81,220,261.63],[87.31,130.81,174.61,261.63],[98,146.83,196,293.66]];
+try{enabled=localStorage.getItem('biocolor-music')==='on';const v=localStorage.getItem('biocolor-music-volume');if(v!==null&&Number.isFinite(+v))volume=Math.max(0,Math.min(1,+v));}catch{}
+function chord(){if(!enabled||document.hidden||ctx?.state!=='running')return;const t=ctx.currentTime;chords[bar++%chords.length].forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;o.detune.value=i%2?3:-3;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.09,t+2.5);g.gain.linearRampToValueAtTime(.07,t+5);g.gain.linearRampToValueAtTime(0,t+8);o.connect(g);g.connect(bus);voices.add(o);o.start(t);o.stop(t+8.1);o.onended=()=>{voices.delete(o);o.disconnect();g.disconnect();};});}
+function stop(){clearInterval(timer);timer=null;for(const o of voices){try{o.stop();}catch{}}voices.clear();}
+async function start(){if(!enabled||document.hidden)return;const A=window.AudioContext||window.webkitAudioContext;if(!A)return;if(!ctx){ctx=new A();bus=ctx.createGain();bus.gain.value=volume;bus.connect(ctx.destination);}await ctx.resume();if(enabled&&!document.hidden&&!timer){chord();timer=setInterval(chord,6000);}}
+addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('#music'),s=document.querySelector('#musicVolume');function sync(){b.textContent=enabled?'Música: activada':'Música ambiental';b.setAttribute('aria-pressed',String(enabled));s.value=Math.round(volume*100);}b.onclick=()=>{enabled=!enabled;try{localStorage.setItem('biocolor-music',enabled?'on':'off');}catch{}sync();if(enabled)start().catch(()=>{});else stop();};s.oninput=()=>{volume=Number(s.value)/100;if(bus)bus.gain.setTargetAtTime(volume,ctx.currentTime,.08);try{localStorage.setItem('biocolor-music-volume',String(volume));}catch{}};sync();});
+for(const e of ['pointerdown','keydown'])addEventListener(e,()=>{if(enabled)start().catch(()=>{});},{capture:true});
+addEventListener('visibilitychange',()=>{if(document.hidden){stop();ctx?.suspend().catch(()=>{});}else if(enabled)start().catch(()=>{});});addEventListener('pagehide',stop);
+})();

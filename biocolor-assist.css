@@ -1,0 +1,21 @@
+.assist-panel {
+  position: fixed;
+  right: 25px;
+  bottom: 115px;
+  width: min(320px, calc(100vw - 50px));
+  max-height: 48vh;
+  overflow: auto;
+  padding: 18px;
+  border: 1px solid #b7e384;
+  border-radius: 14px;
+  background: #123237f5;
+  box-shadow: 0 15px 50px #0008;
+}
+.assist-panel[hidden], .assist-panel p[hidden] { display: none; }
+.assist-panel small { color: #b7e384; letter-spacing: 2px; font-size: 10px; }
+.assist-panel h2 { margin: 9px 0; }
+.assist-panel p { margin: 8px 0; }
+.assist-panel button { font-size: 11px; }
+@media (max-width: 900px) {
+  .assist-panel { right: 12px; bottom: 135px; width: 260px; }
+}

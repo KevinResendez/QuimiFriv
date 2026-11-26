@@ -1,5 +1,7 @@
 # QuimiFriv: Laboratorio del Primer Parcial
 
+BioColor: abre `biocolor.html` y comprueba la insignia **MODELO TEXTURA NATURAL · v3 · SIMULADO**. Comparación de las 24 muestras: `audit/index.html`. Detalles y límites: `INFORME_AUDITORIA.md`.
+
 Portal educativo estático hecho con HTML, CSS y JavaScript. No usa backend, cuentas ni dependencias de instalación. El avance y la preferencia de modo claro u oscuro se guardan en `localStorage` del navegador.
 
 ## Ejecutarlo
